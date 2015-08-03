@@ -1,4 +1,3 @@
-[[test]](# want more information?)
 # welcome to the autobot wiki
 
 The autobot project provides an easy delivery mechanism for maintaining your very own Hubot installation.
