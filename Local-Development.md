@@ -1,5 +1,3 @@
-# Creating your development environment
-
 _We're assuming you've already got all the required software, you can check this by running `./bin/jeeves --check software`._
 
 You can setup your local development environment by running `jeeves -r local`. Lets breakdown what's going on in each of the commands `jeeves` gives us:
